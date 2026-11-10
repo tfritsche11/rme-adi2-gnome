@@ -1,0 +1,16 @@
+[package]
+name = "adi2-dbus-service"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "D-Bus service to control RME ADI-2 DAC FS over USB MIDI"
+
+[dependencies]
+alsa = "0.9"
+zbus = { version = "5", features = ["tokio"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]

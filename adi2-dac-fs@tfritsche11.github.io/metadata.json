@@ -1,0 +1,15 @@
+{
+  "uuid": "adi2-dac-fs@tfritsche11.github.io",
+  "name": "ADI-2 DAC FS Remote",
+  "description": "Control RME ADI-2 DAC FS volume, source, balance, bass/treble and loudness from the GNOME panel.",
+  "version": 1,
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "url": "https://github.com/tfritsche11/rme-adi2-gnome"
+}

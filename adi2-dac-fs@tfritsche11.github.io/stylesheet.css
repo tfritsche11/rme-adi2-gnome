@@ -1,0 +1,107 @@
+.adi2-popup {
+    min-width: 320px;
+    max-width: 360px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.adi2-disconnected {
+    opacity: 0.5;
+}
+
+.adi2-header-item {
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.adi2-header-label {
+    font-size: 1.0em;
+    font-weight: 600;
+}
+
+.adi2-status-item {
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.adi2-status-label {
+    font-size: 0.85em;
+    font-style: italic;
+}
+
+.adi2-row-item {
+    padding-left: 16px;
+    padding-right: 16px;
+    min-height: 32px;
+    spacing: 12px;
+}
+
+.adi2-icon-button {
+    min-width: 28px;
+    min-height: 28px;
+    padding: 4px;
+    border-radius: 6px;
+}
+
+.adi2-icon {
+    icon-size: 16px;
+}
+
+.adi2-slider {
+    min-width: 120px;
+    height: 18px;
+}
+
+.adi2-value-label {
+    font-family: monospace;
+    font-size: 0.9em;
+    min-width: 60px;
+    text-align: right;
+}
+
+.adi2-balance-label {
+    font-size: 0.85em;
+    font-weight: 600;
+    min-width: 18px;
+    text-align: center;
+}
+
+.adi2-source-item {
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.adi2-source-box {
+    spacing: 6px;
+}
+
+.adi2-source-title {
+    font-size: 0.95em;
+}
+
+.adi2-source-row {
+    spacing: 4px;
+}
+
+.adi2-source-button {
+    min-height: 28px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    background-color: rgba(128, 128, 128, 0.08);
+    font-size: 0.85em;
+}
+
+.adi2-source-button-active {
+    background-color: rgba(128, 128, 128, 0.32);
+    font-weight: 600;
+}
+
+.adi2-gain-row {
+    padding-left: 32px;
+}
+
+.adi2-gain-label {
+    font-size: 0.95em;
+    min-width: 80px;
+}

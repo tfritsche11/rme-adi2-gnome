@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- DAC front panel: half-rack case, display, volume knob. Symbolic: single fill, recolored by the shell. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <g fill="#2e3436">
+    <!-- case outline -->
+    <path fill-rule="evenodd" d="M2 3h12a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm0 1a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1z"/>
+    <!-- display -->
+    <rect x="3" y="6" width="5" height="2" rx=".5"/>
+    <!-- buttons under the display -->
+    <rect x="3" y="9" width="2" height="1" rx=".3"/>
+    <rect x="6" y="9" width="2" height="1" rx=".3"/>
+    <!-- volume knob with pointer notch -->
+    <path fill-rule="evenodd" d="M11.5 5a3 3 0 1 1 0 6a3 3 0 1 1 0-6zm-.5 1v2h1V6z"/>
+  </g>
+</svg>

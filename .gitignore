@@ -1,0 +1,12 @@
+/adi2-dbus-service/target/
+/Cargo.lock
+*.swp
+*.swo
+*~
+.DS_Store
+result
+result-*
+
+# RME documents: copyrighted by RME, not redistributed (get them from rme-audio.de)
+*.zip
+*.ods
