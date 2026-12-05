@@ -1,3 +1,4 @@
+import Clutter from 'gi://Clutter';
 import Gio from 'gi://Gio';
 import GLib from 'gi://GLib';
 import St from 'gi://St';
@@ -294,10 +295,12 @@ export default class Adi2DacFsExtension extends Extension {
             can_focus: false,
             style_class: 'adi2-source-item popup-menu-item',
         });
-        const sourceBox = new St.BoxLayout({
-            vertical: true,
-            style_class: 'adi2-source-box',
-        });
+        const sourceBox = new St.BoxLayout({ style_class: 'adi2-source-box' });
+        // GNOME 48 added 'orientation' and GNOME 51 removed 'vertical'
+        if ('orientation' in sourceBox)
+            sourceBox.orientation = Clutter.Orientation.VERTICAL;
+        else
+            sourceBox.vertical = true;
         const sourceLabel = new St.Label({
             text: 'Source',
             style_class: 'adi2-source-title',

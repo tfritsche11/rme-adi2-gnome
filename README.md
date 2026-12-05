@@ -28,7 +28,7 @@ Supported controls:
 - Linux with ALSA (`snd-seq` module loaded)
 - RME ADI-2 DAC FS connected via USB
 - Device setting: **MIDI Control = ON** (menu *Device Mode / DSD; Remap Keys/Diag*)
-- GNOME Shell 45 to 50
+- GNOME Shell 45 to 51
 - Cargo + Rust toolchain (for building the service)
 
 ## Quick install
